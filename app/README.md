@@ -6,7 +6,7 @@ The app is a native wrapper around [ironthreadswrestling.com](https://ironthread
 
 - **Always up to date** — products, prices, collections, and checkout are your live site. Update Shopify, and the app updates instantly. No app releases needed for content changes.
 - **Real checkout** — Shopify's checkout (including Shop Pay, Google Pay, Apple Pay on the web) works inside the app.
-- **Branded** — custom Iron Threads app icon and splash screen (black + gold), offline screen, native status bar.
+- **Branded** — the real Iron Threads anvil logo as app icon and splash screen, offline screen, native status bar.
 
 ```
 app/
@@ -55,9 +55,9 @@ Xcode opens the project. Select your team under **Signing & Capabilities**, pick
 
 ## Customize
 
-### Use your real logo
+### Update the logo art
 
-The current icon/splash art is a generated placeholder (gold "IT" + barbell on black). To swap in your actual logo:
+The icon and splash screens are built from the official Iron Threads anvil logo (`assets/logo.png`). If the logo ever changes:
 
 1. Replace the files in `assets/`:
    - `icon.png` — 1024×1024, your logo on a solid background
