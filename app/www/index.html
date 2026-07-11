@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Iron Threads</title>
+  <style>
+    :root { --bg: #0b0b0d; --gold: #d4af37; --fg: #f0f0f2; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 24px;
+    }
+    .wordmark { font-size: 28px; font-weight: 800; letter-spacing: 6px; }
+    .sub { color: var(--gold); letter-spacing: 8px; font-size: 13px; margin-top: 10px; }
+    .spinner {
+      margin: 32px auto 0; width: 36px; height: 36px; border-radius: 50%;
+      border: 3px solid rgba(212, 175, 55, 0.25); border-top-color: var(--gold);
+      animation: spin 0.9s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="wordmark">IRON THREADS</div>
+    <div class="sub">WRESTLING</div>
+    <div class="spinner"></div>
+  </div>
+  <script>
+    // Fallback shell: the app normally loads the live site via capacitor.config
+    // server.url. If this page is ever shown, try navigating to the store.
+    setTimeout(function () {
+      window.location.href = "https://ironthreadswrestling.com";
+    }, 1200);
+  </script>
+</body>
+</html>
